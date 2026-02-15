@@ -15,7 +15,7 @@
 	<properties>
 		<spring-android-version>1.0.0.RELEASE</spring-android-version>
 		<jackson-version>1.7.2</jackson-version>
-		<simple-version>2.4.1</simple-version>
+		<simple-version>2.7.1</simple-version>
 		<android-rome-version>1.0.0-r2</android-rome-version>
 	</properties>
 	
